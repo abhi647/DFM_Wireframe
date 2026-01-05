@@ -1,0 +1,17 @@
+{
+  "production": {
+    "totalProduction": 12500,
+    "target": 12000,
+    "variance": 500
+  },
+  "dispatch": {
+    "totalDispatched": 11800,
+    "target": 12000,
+    "variance": -200
+  },
+  "otif": {
+    "percentage": 92.5,
+    "target": 95,
+    "variance": -2.5
+  }
+}

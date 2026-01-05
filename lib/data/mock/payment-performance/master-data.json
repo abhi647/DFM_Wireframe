@@ -1,0 +1,474 @@
+{
+  "suppliers": [
+    {
+      "supplierId": "SUP001",
+      "name": "Bharat Polymers Ltd",
+      "category": "Raw Material",
+      "paymentTerms": "Net 30",
+      "contactPerson": "Rajesh Kumar",
+      "contactEmail": "rajesh@bharatpolymers.com"
+    },
+    {
+      "supplierId": "SUP002",
+      "name": "Packaging Solutions India",
+      "category": "Packaging",
+      "paymentTerms": "Net 45",
+      "contactPerson": "Priya Sharma",
+      "contactEmail": "priya@packagingsolutions.in"
+    },
+    {
+      "supplierId": "SUP003",
+      "name": "TechMaint Services",
+      "category": "Services",
+      "paymentTerms": "Net 30",
+      "contactPerson": "Amit Patel",
+      "contactEmail": "amit@techmaint.com"
+    },
+    {
+      "supplierId": "SUP004",
+      "name": "Global Equipment Corp",
+      "category": "Equipment",
+      "paymentTerms": "Net 60",
+      "contactPerson": "Sarah Johnson",
+      "contactEmail": "sarah@globalequip.com"
+    },
+    {
+      "supplierId": "SUP005",
+      "name": "Metro Logistics Services",
+      "category": "Services",
+      "paymentTerms": "Net 30",
+      "contactPerson": "Vikram Singh",
+      "contactEmail": "vikram@metrologistics.in"
+    },
+    {
+      "supplierId": "SUP006",
+      "name": "Premium Labels & Tags",
+      "category": "Packaging",
+      "paymentTerms": "Net 45",
+      "contactPerson": "Anjali Desai",
+      "contactEmail": "anjali@premiumlabels.com"
+    },
+    {
+      "supplierId": "SUP007",
+      "name": "Industrial Chemicals Co",
+      "category": "Raw Material",
+      "paymentTerms": "Net 30",
+      "contactPerson": "Ramesh Verma",
+      "contactEmail": "ramesh@indchemicals.in"
+    },
+    {
+      "supplierId": "SUP008",
+      "name": "PowerGen Solutions",
+      "category": "Services",
+      "paymentTerms": "Net 45",
+      "contactPerson": "Neha Gupta",
+      "contactEmail": "neha@powergen.com"
+    }
+  ],
+  "invoices": [
+    {
+      "invoiceId": "INV001",
+      "invoiceNumber": "BP-2024-1234",
+      "supplierId": "SUP001",
+      "entityType": "Plant",
+      "entityId": "PLT001",
+      "entityName": "Ghaziabad Plant",
+      "amount": 1250000,
+      "invoiceDate": "2024-11-05",
+      "dueDate": "2024-12-05",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 30
+    },
+    {
+      "invoiceId": "INV002",
+      "invoiceNumber": "PSI-2024-5678",
+      "supplierId": "SUP002",
+      "entityType": "Plant",
+      "entityId": "PLT002",
+      "entityName": "Mysuru Plant",
+      "amount": 875000,
+      "invoiceDate": "2024-11-20",
+      "dueDate": "2025-01-04",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV003",
+      "invoiceNumber": "TM-2024-9012",
+      "supplierId": "SUP003",
+      "entityType": "HO",
+      "entityId": "HO",
+      "entityName": "Head Office",
+      "amount": 450000,
+      "invoiceDate": "2024-11-10",
+      "dueDate": "2024-12-10",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 25
+    },
+    {
+      "invoiceId": "INV004",
+      "invoiceNumber": "GEC-2024-3456",
+      "supplierId": "SUP004",
+      "entityType": "Plant",
+      "entityId": "PLT001",
+      "entityName": "Ghaziabad Plant",
+      "amount": 3500000,
+      "invoiceDate": "2024-10-15",
+      "dueDate": "2024-12-14",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 21
+    },
+    {
+      "invoiceId": "INV005",
+      "invoiceNumber": "ML-2024-7890",
+      "supplierId": "SUP005",
+      "entityType": "CFA",
+      "entityId": "CFA001",
+      "entityName": "Mumbai CFA",
+      "amount": 125000,
+      "invoiceDate": "2024-12-01",
+      "dueDate": "2024-12-31",
+      "paidDate": "2024-12-28",
+      "paymentStatus": "Paid"
+    },
+    {
+      "invoiceId": "INV006",
+      "invoiceNumber": "PL-2024-2345",
+      "supplierId": "SUP006",
+      "entityType": "Plant",
+      "entityId": "PLT003",
+      "entityName": "Pune Plant",
+      "amount": 320000,
+      "invoiceDate": "2024-11-25",
+      "dueDate": "2025-01-09",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV007",
+      "invoiceNumber": "IC-2024-6789",
+      "supplierId": "SUP007",
+      "entityType": "Plant",
+      "entityId": "PLT002",
+      "entityName": "Mysuru Plant",
+      "amount": 980000,
+      "invoiceDate": "2024-11-15",
+      "dueDate": "2024-12-15",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 20
+    },
+    {
+      "invoiceId": "INV008",
+      "invoiceNumber": "PG-2024-4567",
+      "supplierId": "SUP008",
+      "entityType": "HO",
+      "entityId": "HO",
+      "entityName": "Head Office",
+      "amount": 675000,
+      "invoiceDate": "2024-12-10",
+      "dueDate": "2025-01-24",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV009",
+      "invoiceNumber": "BP-2024-8901",
+      "supplierId": "SUP001",
+      "entityType": "Plant",
+      "entityId": "PLT003",
+      "entityName": "Pune Plant",
+      "amount": 1100000,
+      "invoiceDate": "2024-12-01",
+      "dueDate": "2024-12-31",
+      "paidDate": "2024-12-30",
+      "paymentStatus": "Paid"
+    },
+    {
+      "invoiceId": "INV010",
+      "invoiceNumber": "PSI-2024-1122",
+      "supplierId": "SUP002",
+      "entityType": "CFA",
+      "entityId": "CFA002",
+      "entityName": "Delhi CFA",
+      "amount": 225000,
+      "invoiceDate": "2024-11-18",
+      "dueDate": "2025-01-02",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 2
+    },
+    {
+      "invoiceId": "INV011",
+      "invoiceNumber": "TM-2024-3344",
+      "supplierId": "SUP003",
+      "entityType": "Plant",
+      "entityId": "PLT001",
+      "entityName": "Ghaziabad Plant",
+      "amount": 380000,
+      "invoiceDate": "2024-12-05",
+      "dueDate": "2025-01-04",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV012",
+      "invoiceNumber": "ML-2024-5566",
+      "supplierId": "SUP005",
+      "entityType": "CFA",
+      "entityId": "CFA003",
+      "entityName": "Bangalore CFA",
+      "amount": 145000,
+      "invoiceDate": "2024-11-08",
+      "dueDate": "2024-12-08",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 27
+    },
+    {
+      "invoiceId": "INV013",
+      "invoiceNumber": "PL-2024-7788",
+      "supplierId": "SUP006",
+      "entityType": "Plant",
+      "entityId": "PLT002",
+      "entityName": "Mysuru Plant",
+      "amount": 295000,
+      "invoiceDate": "2024-12-12",
+      "dueDate": "2025-01-26",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV014",
+      "invoiceNumber": "IC-2024-9900",
+      "supplierId": "SUP007",
+      "entityType": "HO",
+      "entityId": "HO",
+      "entityName": "Head Office",
+      "amount": 520000,
+      "invoiceDate": "2024-11-01",
+      "dueDate": "2024-12-01",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 34
+    },
+    {
+      "invoiceId": "INV015",
+      "invoiceNumber": "BP-2024-2211",
+      "supplierId": "SUP001",
+      "entityType": "Plant",
+      "entityId": "PLT002",
+      "entityName": "Mysuru Plant",
+      "amount": 1325000,
+      "invoiceDate": "2024-10-25",
+      "dueDate": "2024-11-24",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 41
+    },
+    {
+      "invoiceId": "INV016",
+      "invoiceNumber": "GEC-2024-4433",
+      "supplierId": "SUP004",
+      "entityType": "Plant",
+      "entityId": "PLT003",
+      "entityName": "Pune Plant",
+      "amount": 2800000,
+      "invoiceDate": "2024-11-05",
+      "dueDate": "2025-01-04",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV017",
+      "invoiceNumber": "PSI-2024-6655",
+      "supplierId": "SUP002",
+      "entityType": "Plant",
+      "entityId": "PLT001",
+      "entityName": "Ghaziabad Plant",
+      "amount": 765000,
+      "invoiceDate": "2024-12-15",
+      "dueDate": "2025-01-29",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV018",
+      "invoiceNumber": "TM-2024-8877",
+      "supplierId": "SUP003",
+      "entityType": "CFA",
+      "entityId": "CFA001",
+      "entityName": "Mumbai CFA",
+      "amount": 185000,
+      "invoiceDate": "2024-11-22",
+      "dueDate": "2024-12-22",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 13
+    },
+    {
+      "invoiceId": "INV019",
+      "invoiceNumber": "ML-2024-1100",
+      "supplierId": "SUP005",
+      "entityType": "CFA",
+      "entityId": "CFA002",
+      "entityName": "Delhi CFA",
+      "amount": 135000,
+      "invoiceDate": "2024-12-08",
+      "dueDate": "2025-01-07",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV020",
+      "invoiceNumber": "PG-2024-3322",
+      "supplierId": "SUP008",
+      "entityType": "Plant",
+      "entityId": "PLT001",
+      "entityName": "Ghaziabad Plant",
+      "amount": 590000,
+      "invoiceDate": "2024-11-12",
+      "dueDate": "2024-12-27",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 8
+    },
+    {
+      "invoiceId": "INV021",
+      "invoiceNumber": "PL-2024-5544",
+      "supplierId": "SUP006",
+      "entityType": "CFA",
+      "entityId": "CFA003",
+      "entityName": "Bangalore CFA",
+      "amount": 210000,
+      "invoiceDate": "2024-12-18",
+      "dueDate": "2025-02-01",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV022",
+      "invoiceNumber": "IC-2024-7766",
+      "supplierId": "SUP007",
+      "entityType": "Plant",
+      "entityId": "PLT003",
+      "entityName": "Pune Plant",
+      "amount": 1050000,
+      "invoiceDate": "2024-12-20",
+      "dueDate": "2025-01-19",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV023",
+      "invoiceNumber": "BP-2024-9988",
+      "supplierId": "SUP001",
+      "entityType": "HO",
+      "entityId": "HO",
+      "entityName": "Head Office",
+      "amount": 895000,
+      "invoiceDate": "2024-10-20",
+      "dueDate": "2024-11-19",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 46
+    },
+    {
+      "invoiceId": "INV024",
+      "invoiceNumber": "PSI-2024-2200",
+      "supplierId": "SUP002",
+      "entityType": "CFA",
+      "entityId": "CFA001",
+      "entityName": "Mumbai CFA",
+      "amount": 340000,
+      "invoiceDate": "2024-11-28",
+      "dueDate": "2025-01-12",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV025",
+      "invoiceNumber": "TM-2024-4411",
+      "supplierId": "SUP003",
+      "entityType": "Plant",
+      "entityId": "PLT002",
+      "entityName": "Mysuru Plant",
+      "amount": 425000,
+      "invoiceDate": "2024-11-05",
+      "dueDate": "2024-12-05",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 30
+    },
+    {
+      "invoiceId": "INV026",
+      "invoiceNumber": "GEC-2024-6622",
+      "supplierId": "SUP004",
+      "entityType": "HO",
+      "entityId": "HO",
+      "entityName": "Head Office",
+      "amount": 4200000,
+      "invoiceDate": "2024-09-15",
+      "dueDate": "2024-11-14",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 51
+    },
+    {
+      "invoiceId": "INV027",
+      "invoiceNumber": "ML-2024-8833",
+      "supplierId": "SUP005",
+      "entityType": "Plant",
+      "entityId": "PLT003",
+      "entityName": "Pune Plant",
+      "amount": 155000,
+      "invoiceDate": "2024-12-22",
+      "dueDate": "2025-01-21",
+      "paymentStatus": "Due Soon"
+    },
+    {
+      "invoiceId": "INV028",
+      "invoiceNumber": "PG-2024-1199",
+      "supplierId": "SUP008",
+      "entityType": "CFA",
+      "entityId": "CFA002",
+      "entityName": "Delhi CFA",
+      "amount": 480000,
+      "invoiceDate": "2024-11-15",
+      "dueDate": "2024-12-30",
+      "paymentStatus": "Overdue",
+      "daysOverdue": 5
+    }
+  ],
+  "plants": [
+    {
+      "id": "PLT001",
+      "name": "Ghaziabad Plant",
+      "code": "PLT001",
+      "location": "Ghaziabad, UP",
+      "capacity": 50000,
+      "status": "active"
+    },
+    {
+      "id": "PLT002",
+      "name": "Mysuru Plant",
+      "code": "PLT002",
+      "location": "Mysuru, Karnataka",
+      "capacity": 50000,
+      "status": "active"
+    },
+    {
+      "id": "PLT003",
+      "name": "Pune Plant",
+      "code": "PLT003",
+      "location": "Pune, Maharashtra",
+      "capacity": 50000,
+      "status": "active"
+    }
+  ],
+  "cfas": [
+    {
+      "id": "CFA001",
+      "name": "Mumbai CFA",
+      "location": "Mumbai, Maharashtra",
+      "capacity": 25000,
+      "channelType": "Mixed",
+      "status": "active"
+    },
+    {
+      "id": "CFA002",
+      "name": "Delhi CFA",
+      "location": "Delhi",
+      "capacity": 25000,
+      "channelType": "Mixed",
+      "status": "active"
+    },
+    {
+      "id": "CFA003",
+      "name": "Bangalore CFA",
+      "location": "Bangalore, Karnataka",
+      "capacity": 25000,
+      "channelType": "Mixed",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "orderFulfillment": {
+    "otifPercentage": {
+      "title": "OTIF% (Orders Serviced Within Norms)",
+      "unit": "%",
+      "period": "MTD",
+      "value": 35.4,
+      "target": 95,
+      "status": "warning",
+      "trend": [
+        34.84,
+        35.52,
+        35.68,
+        35.16,
+        35.4,
+        35.4
+      ],
+      "breakdown": [
+        {
+          "cfaId": "cfa-001",
+          "cfaName": "Delhi CFA",
+          "value": 36.08,
+          "customers": [
+            {
+              "customerId": "cust-001",
+              "customerName": "BuildMart Retail",
+              "value": 37,
+              "orders": [
+                {
+                  "orderId": "ord-001",
+                  "orderNumber": "ORD-2024-001",
+                  "value": 34,
+                  "targetDate": "2024-01-18",
+                  "actualDate": "2024-01-19",
+                  "onTime": false
+                }
+              ],
+              "rootCauses": {
+                "stockNotAvailable": 1.4,
+                "warehouseDelays": 1.12,
+                "transitDelays": 0.48
+              }
+            },
+            {
+              "customerId": "cust-004",
+              "customerName": "MegaProject Builders",
+              "value": 34.12,
+              "orders": [],
+              "rootCauses": {
+                "stockNotAvailable": 2.88,
+                "warehouseDelays": 2.04,
+                "transitDelays": 0.96
+              }
+            }
+          ]
+        },
+        {
+          "cfaId": "cfa-002",
+          "cfaName": "Mumbai CFA",
+          "value": 35.64,
+          "customers": [
+            {
+              "customerId": "cust-003",
+              "customerName": "HomePro Solutions",
+              "value": 36.72,
+              "orders": [
+                {
+                  "orderId": "ord-002",
+                  "orderNumber": "ORD-2024-002",
+                  "value": 40,
+                  "targetDate": "2024-01-20",
+                  "actualDate": "2024-01-20",
+                  "onTime": true
+                }
+              ],
+              "rootCauses": {
+                "stockNotAvailable": 1.68,
+                "warehouseDelays": 1,
+                "transitDelays": 0.6
+              }
+            },
+            {
+              "customerId": "cust-002",
+              "customerName": "ConstructCo Enterprises",
+              "value": 35,
+              "orders": [],
+              "rootCauses": {
+                "stockNotAvailable": 2.72,
+                "warehouseDelays": 1.48,
+                "transitDelays": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "cfaId": "cfa-003",
+          "cfaName": "Bangalore CFA",
+          "value": 34.48,
+          "customers": [
+            {
+              "customerId": "cust-005",
+              "customerName": "Urban Hardware Stores",
+              "value": 34.48,
+              "orders": [],
+              "rootCauses": {
+                "stockNotAvailable": 3,
+                "warehouseDelays": 1.68,
+                "transitDelays": 0.84
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "cartonFillRate": {
+      "title": "Carton Fill Rate",
+      "unit": "%",
+      "period": "MTD",
+      "value": 37.52,
+      "target": 98,
+      "status": "warning",
+      "trend": [
+        37.24,
+        37.68,
+        37.52,
+        37.4,
+        37.6,
+        37.52
+      ],
+      "breakdown": [
+        {
+          "cfaId": "cfa-001",
+          "cfaName": "Delhi CFA",
+          "value": 38.08,
+          "customers": [
+            {
+              "customerId": "cust-001",
+              "customerName": "BuildMart Retail",
+              "value": 38.4
+            },
+            {
+              "customerId": "cust-004",
+              "customerName": "MegaProject Builders",
+              "value": 31.68
+            }
+          ]
+        },
+        {
+          "cfaId": "cfa-002",
+          "cfaName": "Mumbai CFA",
+          "value": 37.8,
+          "customers": [
+            {
+              "customerId": "cust-003",
+              "customerName": "HomePro Solutions",
+              "value": 40
+            },
+            {
+              "customerId": "cust-002",
+              "customerName": "ConstructCo Enterprises",
+              "value": 36.84
+            }
+          ]
+        },
+        {
+          "cfaId": "cfa-003",
+          "cfaName": "Bangalore CFA",
+          "value": 36.68,
+          "customers": [
+            {
+              "customerId": "cust-005",
+              "customerName": "Urban Hardware Stores",
+              "value": 36.68
+            }
+          ]
+        }
+      ],
+      "rootCauses": {
+        "stockNotAvailable": 1.8,
+        "stockAvailableNotInvoiced": 0.68
+      }
+    },
+    "skuFillRate": {
+      "title": "SKU Fill Rate",
+      "unit": "%",
+      "period": "MTD",
+      "value": 36.12,
+      "target": 95,
+      "status": "warning",
+      "trend": [
+        35.92,
+        36.48,
+        36.2,
+        35.96,
+        36.28,
+        36.12
+      ],
+      "breakdown": [
+        {
+          "cfaId": "cfa-001",
+          "cfaName": "Delhi CFA",
+          "value": 36.72,
+          "customerSkuBreakdown": [
+            {
+              "customer": "BuildMart Retail",
+              "sku": "SKU-001",
+              "value": 38.08
+            },
+            {
+              "customer": "BuildMart Retail",
+              "sku": "SKU-003",
+              "value": 35.4
+            },
+            {
+              "customer": "MegaProject Builders",
+              "sku": "SKU-002",
+              "value": 32.84
+            },
+            {
+              "customer": "MegaProject Builders",
+              "sku": "SKU-004",
+              "value": 34.12
+            }
+          ]
+        },
+        {
+          "cfaId": "cfa-002",
+          "cfaName": "Mumbai CFA",
+          "value": 36.84,
+          "customerSkuBreakdown": [
+            {
+              "customer": "HomePro Solutions",
+              "sku": "SKU-005",
+              "value": 40
+            },
+            {
+              "customer": "HomePro Solutions",
+              "sku": "SKU-007",
+              "value": 38.6
+            },
+            {
+              "customer": "ConstructCo Enterprises",
+              "sku": "SKU-001",
+              "value": 35.48
+            }
+          ]
+        },
+        {
+          "cfaId": "cfa-003",
+          "cfaName": "Bangalore CFA",
+          "value": 34.84,
+          "customerSkuBreakdown": [
+            {
+              "customer": "Urban Hardware Stores",
+              "sku": "SKU-002",
+              "value": 35.68
+            },
+            {
+              "customer": "Urban Hardware Stores",
+              "sku": "SKU-006",
+              "value": 34
+            }
+          ]
+        }
+      ],
+      "rootCauses": {
+        "stockNotAvailable": 2.72,
+        "stockAvailableNotInvoiced": 1.16
+      }
+    }
+  },
+  "stockManagement": {
+    "stockCoverage": {
+      "title": "Stock Coverage vs Norms",
+      "unit": "%",
+      "period": "As on date",
+      "value": 37,
+      "target": 100,
+      "status": "warning",
+      "trend": [
+        36.6,
+        37.24,
+        37.12,
+        36.76,
+        37.08,
+        37
+      ],
+      "breakdown": [
+        {
+          "channel": "Modern Trade",
+          "norm": "5 days",
+          "value": 38.08,
+          "cfaBreakdown": [
+            {
+              "cfaId": "cfa-001",
+              "cfaName": "Delhi CFA",
+              "value": 38.6,
+              "availableQty": 1930,
+              "normQty": 2000,
+              "skuBreakdown": [
+                {
+                  "sku": "SKU-001",
+                  "value": 39.2,
+                  "daysOfStock": 1.96
+                },
+                {
+                  "sku": "SKU-003",
+                  "value": 37,
+                  "daysOfStock": 1.84
+                }
+              ]
+            },
+            {
+              "cfaId": "cfa-002",
+              "cfaName": "Mumbai CFA",
+              "value": 37.68,
+              "availableQty": 1507.2,
+              "normQty": 1600,
+              "skuBreakdown": [
+                {
+                  "sku": "SKU-005",
+                  "value": 40,
+                  "daysOfStock": 2
+                },
+                {
+                  "sku": "SKU-007",
+                  "value": 35.4,
+                  "daysOfStock": 1.76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "channel": "E-commerce",
+          "norm": "20 days",
+          "value": 35.48,
+          "cfaBreakdown": [
+            {
+              "cfaId": "cfa-002",
+              "cfaName": "Mumbai CFA",
+              "value": 35.48,
+              "availableQty": 7096,
+              "normQty": 8000,
+              "skuBreakdown": [
+                {
+                  "sku": "SKU-005",
+                  "value": 37,
+                  "daysOfStock": 7.4
+                },
+                {
+                  "sku": "SKU-007",
+                  "value": 34,
+                  "daysOfStock": 6.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "channel": "Large Projects",
+          "norm": "10 days",
+          "value": 37.52,
+          "cfaBreakdown": [
+            {
+              "cfaId": "cfa-001",
+              "cfaName": "Delhi CFA",
+              "value": 37.52,
+              "availableQty": 3752,
+              "normQty": 4000,
+              "skuBreakdown": [
+                {
+                  "sku": "SKU-002",
+                  "value": 38,
+                  "daysOfStock": 3.8
+                },
+                {
+                  "sku": "SKU-004",
+                  "value": 37,
+                  "daysOfStock": 3.72
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "bbnd": {
+      "title": "BBND (Billed But Not Dispatched)",
+      "unit": "cases",
+      "period": "As on date",
+      "value": 740,
+      "valueINR": 370000,
+      "status": "warning",
+      "trend": [
+        688,
+        720,
+        760,
+        728,
+        712,
+        740
+      ],
+      "breakdown": [
+        {
+          "cfaId": "cfa-001",
+          "cfaName": "Delhi CFA",
+          "value": 328,
+          "valueINR": 164000,
+          "skuBreakdown": [
+            {
+              "sku": "SKU-001",
+              "value": 140,
+              "valueINR": 70000,
+              "daysAged": 1.2
+            },
+            {
+              "sku": "SKU-002",
+              "value": 112,
+              "valueINR": 56000,
+              "daysAged": 0.8
+            },
+            {
+              "sku": "SKU-004",
+              "value": 76,
+              "valueINR": 38000,
+              "daysAged": 2
+            }
+          ]
+        },
+        {
+          "cfaId": "cfa-002",
+          "cfaName": "Mumbai CFA",
+          "value": 260,
+          "valueINR": 130000,
+          "skuBreakdown": [
+            {
+              "sku": "SKU-005",
+              "value": 152,
+              "valueINR": 76000,
+              "daysAged": 1.6
+            },
+            {
+              "sku": "SKU-007",
+              "value": 108,
+              "valueINR": 54000,
+              "daysAged": 0.8
+            }
+          ]
+        },
+        {
+          "cfaId": "cfa-003",
+          "cfaName": "Bangalore CFA",
+          "value": 152,
+          "valueINR": 76000,
+          "skuBreakdown": [
+            {
+              "sku": "SKU-002",
+              "value": 88,
+              "valueINR": 44000,
+              "daysAged": 1.2
+            },
+            {
+              "sku": "SKU-006",
+              "value": 64,
+              "valueINR": 32000,
+              "daysAged": 2.4
+            }
+          ]
+        }
+      ]
+    },
+    "stockAge": {
+      "title": "Stock Age at CFAs",
+      "unit": "cases",
+      "period": "As on date",
+      "lessThan50Percent": 860,
+      "lessThan20Percent": 232,
+      "expired": 50,
+      "status": "warning",
+      "breakdown": [
+        {
+          "cfaId": "cfa-001",
+          "cfaName": "Delhi CFA",
+          "lessThan50Percent": 380,
+          "lessThan20Percent": 112,
+          "expired": 24,
+          "skuBreakdown": [
+            {
+              "sku": "SKU-003",
+              "name": "Quick Set 25kg",
+              "shelfLifeDays": 60,
+              "lessThan50Percent": 168,
+              "lessThan20Percent": 60,
+              "expired": 14,
+              "valueINR": 84000
+            },
+            {
+              "sku": "SKU-001",
+              "name": "Premium Mix 25kg",
+              "shelfLifeDays": 90,
+              "lessThan50Percent": 140,
+              "lessThan20Percent": 32,
+              "expired": 6,
+              "valueINR": 70000
+            },
+            {
+              "sku": "SKU-005",
+              "name": "Waterproof Mix 30kg",
+              "shelfLifeDays": 90,
+              "lessThan50Percent": 72,
+              "lessThan20Percent": 20,
+              "expired": 4,
+              "valueINR": 36000
+            }
+          ]
+        },
+        {
+          "cfaId": "cfa-002",
+          "cfaName": "Mumbai CFA",
+          "lessThan50Percent": 312,
+          "lessThan20Percent": 76,
+          "expired": 16,
+          "skuBreakdown": [
+            {
+              "sku": "SKU-003",
+              "name": "Quick Set 25kg",
+              "shelfLifeDays": 60,
+              "lessThan50Percent": 140,
+              "lessThan20Percent": 40,
+              "expired": 10,
+              "valueINR": 70000
+            },
+            {
+              "sku": "SKU-005",
+              "name": "Waterproof Mix 30kg",
+              "shelfLifeDays": 90,
+              "lessThan50Percent": 112,
+              "lessThan20Percent": 24,
+              "expired": 4,
+              "valueINR": 56000
+            },
+            {
+              "sku": "SKU-007",
+              "name": "Tile Adhesive 20kg",
+              "shelfLifeDays": 180,
+              "lessThan50Percent": 60,
+              "lessThan20Percent": 12,
+              "expired": 2,
+              "valueINR": 30000
+            }
+          ]
+        },
+        {
+          "cfaId": "cfa-003",
+          "cfaName": "Bangalore CFA",
+          "lessThan50Percent": 168,
+          "lessThan20Percent": 44,
+          "expired": 10,
+          "skuBreakdown": [
+            {
+              "sku": "SKU-003",
+              "name": "Quick Set 25kg",
+              "shelfLifeDays": 60,
+              "lessThan50Percent": 88,
+              "lessThan20Percent": 26,
+              "expired": 6,
+              "valueINR": 44000
+            },
+            {
+              "sku": "SKU-006",
+              "name": "Floor Leveling 25kg",
+              "shelfLifeDays": 150,
+              "lessThan50Percent": 80,
+              "lessThan20Percent": 18,
+              "expired": 4,
+              "valueINR": 40000
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

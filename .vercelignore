@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Next.js
+.next
+out
+
+# Testing
+coverage
+.nyc_output
+
+# Misc
+.DS_Store
+*.pem
+.env*.local
+
+# Debug
+*.log
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Temporary files
+.cache
+tmp
+temp
+
+# Scripts (optional - only if you don't want to deploy these)
+scripts/
+
+# Source product plan (optional - not needed in production)
+../product-plan/

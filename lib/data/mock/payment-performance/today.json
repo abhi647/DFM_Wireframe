@@ -1,0 +1,427 @@
+{
+  "overdueInvoices": {
+    "value": 5.6,
+    "status": "critical",
+    "trend": {
+      "direction": "up",
+      "value": 6.68,
+      "period": "vs last month"
+    },
+    "breakdown": [
+      {
+        "entityType": "HO",
+        "entityId": "HO",
+        "entityName": "Head Office",
+        "count": 1.6,
+        "amount": 2296000,
+        "avgDaysOverdue": 15.6,
+        "topSuppliers": [
+          {
+            "supplierId": "SUP004",
+            "supplierName": "Global Equipment Corp",
+            "count": 0.4,
+            "amount": 1680000
+          },
+          {
+            "supplierId": "SUP001",
+            "supplierName": "Bharat Polymers Ltd",
+            "count": 0.4,
+            "amount": 358000
+          },
+          {
+            "supplierId": "SUP007",
+            "supplierName": "Industrial Chemicals Co",
+            "count": 0.4,
+            "amount": 208000
+          }
+        ]
+      },
+      {
+        "entityType": "Plant",
+        "entityId": "PLT001",
+        "entityName": "Ghaziabad Plant",
+        "count": 1.2,
+        "amount": 888000,
+        "avgDaysOverdue": 7.88,
+        "topSuppliers": [
+          {
+            "supplierId": "SUP001",
+            "supplierName": "Bharat Polymers Ltd",
+            "count": 0.4,
+            "amount": 500000
+          },
+          {
+            "supplierId": "SUP008",
+            "supplierName": "PowerGen Solutions",
+            "count": 0.4,
+            "amount": 236000
+          },
+          {
+            "supplierId": "SUP004",
+            "supplierName": "Global Equipment Corp",
+            "count": 0.4,
+            "amount": 1400000
+          }
+        ]
+      },
+      {
+        "entityType": "Plant",
+        "entityId": "PLT002",
+        "entityName": "Mysuru Plant",
+        "count": 1.2,
+        "amount": 1092000,
+        "avgDaysOverdue": 12.12,
+        "topSuppliers": [
+          {
+            "supplierId": "SUP001",
+            "supplierName": "Bharat Polymers Ltd",
+            "count": 0.4,
+            "amount": 530000
+          },
+          {
+            "supplierId": "SUP007",
+            "supplierName": "Industrial Chemicals Co",
+            "count": 0.4,
+            "amount": 392000
+          },
+          {
+            "supplierId": "SUP003",
+            "supplierName": "TechMaint Services",
+            "count": 0.4,
+            "amount": 170000
+          }
+        ]
+      },
+      {
+        "entityType": "Plant",
+        "entityId": "PLT003",
+        "entityName": "Pune Plant",
+        "count": 0,
+        "amount": 0,
+        "avgDaysOverdue": 0,
+        "topSuppliers": []
+      },
+      {
+        "entityType": "CFA",
+        "entityId": "CFA001",
+        "entityName": "Mumbai CFA",
+        "count": 0.4,
+        "amount": 74000,
+        "avgDaysOverdue": 5.2,
+        "topSuppliers": [
+          {
+            "supplierId": "SUP003",
+            "supplierName": "TechMaint Services",
+            "count": 0.4,
+            "amount": 74000
+          }
+        ]
+      },
+      {
+        "entityType": "CFA",
+        "entityId": "CFA002",
+        "entityName": "Delhi CFA",
+        "count": 0.8,
+        "amount": 282000,
+        "avgDaysOverdue": 1.4,
+        "topSuppliers": [
+          {
+            "supplierId": "SUP008",
+            "supplierName": "PowerGen Solutions",
+            "count": 0.4,
+            "amount": 192000
+          },
+          {
+            "supplierId": "SUP002",
+            "supplierName": "Packaging Solutions India",
+            "count": 0.4,
+            "amount": 90000
+          }
+        ]
+      },
+      {
+        "entityType": "CFA",
+        "entityId": "CFA003",
+        "entityName": "Bangalore CFA",
+        "count": 0.4,
+        "amount": 58000,
+        "avgDaysOverdue": 10.8,
+        "topSuppliers": [
+          {
+            "supplierId": "SUP005",
+            "supplierName": "Metro Logistics Services",
+            "count": 0.4,
+            "amount": 58000
+          }
+        ]
+      }
+    ]
+  },
+  "overdueAmount": {
+    "value": 4.69,
+    "valueINR": 4690000,
+    "status": "critical",
+    "trend": {
+      "direction": "up",
+      "value": 9.8,
+      "period": "vs last month"
+    },
+    "breakdown": [
+      {
+        "entityType": "HO",
+        "entityId": "HO",
+        "entityName": "Head Office",
+        "amount": 2296000,
+        "percentage": 19.56
+      },
+      {
+        "entityType": "Plant",
+        "entityId": "PLT001",
+        "entityName": "Ghaziabad Plant",
+        "amount": 888000,
+        "percentage": 7.56
+      },
+      {
+        "entityType": "Plant",
+        "entityId": "PLT002",
+        "entityName": "Mysuru Plant",
+        "amount": 1092000,
+        "percentage": 9.32
+      },
+      {
+        "entityType": "Plant",
+        "entityId": "PLT003",
+        "entityName": "Pune Plant",
+        "amount": 0,
+        "percentage": 0
+      },
+      {
+        "entityType": "CFA",
+        "entityId": "CFA001",
+        "entityName": "Mumbai CFA",
+        "amount": 74000,
+        "percentage": 0.64
+      },
+      {
+        "entityType": "CFA",
+        "entityId": "CFA002",
+        "entityName": "Delhi CFA",
+        "amount": 282000,
+        "percentage": 2.4
+      },
+      {
+        "entityType": "CFA",
+        "entityId": "CFA003",
+        "entityName": "Bangalore CFA",
+        "amount": 58000,
+        "percentage": 0.48
+      }
+    ]
+  },
+  "avgDaysOverdue": {
+    "value": 10.16,
+    "status": "critical",
+    "trend": {
+      "direction": "up",
+      "value": 4.92,
+      "period": "vs last month"
+    },
+    "breakdown": [
+      {
+        "entityType": "HO",
+        "entityId": "HO",
+        "entityName": "Head Office",
+        "avgDays": 15.6
+      },
+      {
+        "entityType": "Plant",
+        "entityId": "PLT001",
+        "entityName": "Ghaziabad Plant",
+        "avgDays": 7.88
+      },
+      {
+        "entityType": "Plant",
+        "entityId": "PLT002",
+        "entityName": "Mysuru Plant",
+        "avgDays": 12.12
+      },
+      {
+        "entityType": "Plant",
+        "entityId": "PLT003",
+        "entityName": "Pune Plant",
+        "avgDays": 0
+      },
+      {
+        "entityType": "CFA",
+        "entityId": "CFA001",
+        "entityName": "Mumbai CFA",
+        "avgDays": 5.2
+      },
+      {
+        "entityType": "CFA",
+        "entityId": "CFA002",
+        "entityName": "Delhi CFA",
+        "avgDays": 1.4
+      },
+      {
+        "entityType": "CFA",
+        "entityId": "CFA003",
+        "entityName": "Bangalore CFA",
+        "avgDays": 10.8
+      }
+    ]
+  },
+  "supplierPaymentStatus": {
+    "value": 15,
+    "onTimeCount": 1.2,
+    "lateCount": 2,
+    "status": "critical",
+    "trend": {
+      "direction": "down",
+      "value": 8.88,
+      "period": "vs last month"
+    },
+    "breakdown": [
+      {
+        "supplierId": "SUP004",
+        "supplierName": "Global Equipment Corp",
+        "category": "Equipment",
+        "paymentTerms": "Net 60",
+        "totalInvoices": 1.2,
+        "overdueInvoices": 0.8,
+        "overdueAmount": 3080000,
+        "avgDaysOverdue": 14.4,
+        "oldestInvoiceDate": "2024-09-15",
+        "status": "Critical"
+      },
+      {
+        "supplierId": "SUP001",
+        "supplierName": "Bharat Polymers Ltd",
+        "category": "Raw Material",
+        "paymentTerms": "Net 30",
+        "totalInvoices": 1.6,
+        "overdueInvoices": 1.2,
+        "overdueAmount": 1388000,
+        "avgDaysOverdue": 15.6,
+        "oldestInvoiceDate": "2024-10-20",
+        "status": "Critical"
+      },
+      {
+        "supplierId": "SUP007",
+        "supplierName": "Industrial Chemicals Co",
+        "category": "Raw Material",
+        "paymentTerms": "Net 30",
+        "totalInvoices": 1.2,
+        "overdueInvoices": 0.8,
+        "overdueAmount": 600000,
+        "avgDaysOverdue": 10.8,
+        "oldestInvoiceDate": "2024-11-01",
+        "status": "Critical"
+      },
+      {
+        "supplierId": "SUP003",
+        "supplierName": "TechMaint Services",
+        "category": "Services",
+        "paymentTerms": "Net 30",
+        "totalInvoices": 1.6,
+        "overdueInvoices": 1.2,
+        "overdueAmount": 424000,
+        "avgDaysOverdue": 9.08,
+        "oldestInvoiceDate": "2024-11-05",
+        "status": "Critical"
+      },
+      {
+        "supplierId": "SUP008",
+        "supplierName": "PowerGen Solutions",
+        "category": "Services",
+        "paymentTerms": "Net 45",
+        "totalInvoices": 1.2,
+        "overdueInvoices": 0.8,
+        "overdueAmount": 428000,
+        "avgDaysOverdue": 2.6,
+        "oldestInvoiceDate": "2024-11-12",
+        "status": "Warning"
+      },
+      {
+        "supplierId": "SUP002",
+        "supplierName": "Packaging Solutions India",
+        "category": "Packaging",
+        "paymentTerms": "Net 45",
+        "totalInvoices": 2,
+        "overdueInvoices": 0.4,
+        "overdueAmount": 90000,
+        "avgDaysOverdue": 0.8,
+        "oldestInvoiceDate": "2024-11-18",
+        "status": "Warning"
+      },
+      {
+        "supplierId": "SUP005",
+        "supplierName": "Metro Logistics Services",
+        "category": "Services",
+        "paymentTerms": "Net 30",
+        "totalInvoices": 2,
+        "overdueInvoices": 0.4,
+        "overdueAmount": 58000,
+        "avgDaysOverdue": 10.8,
+        "oldestInvoiceDate": "2024-11-08",
+        "status": "Critical"
+      },
+      {
+        "supplierId": "SUP006",
+        "supplierName": "Premium Labels & Tags",
+        "category": "Packaging",
+        "paymentTerms": "Net 45",
+        "totalInvoices": 1.6,
+        "overdueInvoices": 0,
+        "overdueAmount": 0,
+        "avgDaysOverdue": 0,
+        "oldestInvoiceDate": "2024-11-25",
+        "status": "On Time"
+      }
+    ]
+  },
+  "agingAnalysis": {
+    "buckets": [
+      {
+        "range": "1-7 days",
+        "minDays": 0.4,
+        "maxDays": 2.8,
+        "count": 0.8,
+        "amount": 282000,
+        "percentage": 2.4
+      },
+      {
+        "range": "8-15 days",
+        "minDays": 3.2,
+        "maxDays": 6,
+        "count": 0.4,
+        "amount": 74000,
+        "percentage": 0.64
+      },
+      {
+        "range": "16-30 days",
+        "minDays": 6.4,
+        "maxDays": 12,
+        "count": 2,
+        "amount": 1202000,
+        "percentage": 10.24
+      },
+      {
+        "range": "31-60 days",
+        "minDays": 12.4,
+        "maxDays": 24,
+        "count": 1.6,
+        "amount": 1452000,
+        "percentage": 12.4
+      },
+      {
+        "range": "60+ days",
+        "minDays": 24.4,
+        "maxDays": 399.6,
+        "count": 0.8,
+        "amount": 1680000,
+        "percentage": 14.32
+      }
+    ]
+  }
+}

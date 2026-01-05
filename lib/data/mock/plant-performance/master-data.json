@@ -1,0 +1,212 @@
+{
+  "plants": [
+    {
+      "id": "plant-001",
+      "name": "Greater Noida Plant",
+      "code": "GN",
+      "location": "Greater Noida, UP",
+      "capacity": 50000,
+      "status": "active"
+    },
+    {
+      "id": "plant-002",
+      "name": "Pune Plant",
+      "code": "PUN",
+      "location": "Pune, Maharashtra",
+      "capacity": 35000,
+      "status": "active"
+    },
+    {
+      "id": "plant-003",
+      "name": "Bangalore Plant",
+      "code": "BLR",
+      "location": "Bangalore, Karnataka",
+      "capacity": 40000,
+      "status": "active"
+    }
+  ],
+  "productionLines": [
+    {
+      "id": "line-001",
+      "plantId": "plant-001",
+      "name": "Line A1",
+      "plantCode": "GN",
+      "status": "active",
+      "currentSKU": "SKU-001"
+    },
+    {
+      "id": "line-002",
+      "plantId": "plant-001",
+      "name": "Line A2",
+      "plantCode": "GN",
+      "status": "active",
+      "currentSKU": "SKU-003"
+    },
+    {
+      "id": "line-003",
+      "plantId": "plant-001",
+      "name": "Line A3",
+      "plantCode": "GN",
+      "status": "maintenance",
+      "currentSKU": null
+    },
+    {
+      "id": "line-004",
+      "plantId": "plant-002",
+      "name": "Line B1",
+      "plantCode": "PUN",
+      "status": "active",
+      "currentSKU": "SKU-005"
+    },
+    {
+      "id": "line-005",
+      "plantId": "plant-002",
+      "name": "Line B2",
+      "plantCode": "PUN",
+      "status": "active",
+      "currentSKU": "SKU-007"
+    },
+    {
+      "id": "line-006",
+      "plantId": "plant-003",
+      "name": "Line C1",
+      "plantCode": "BLR",
+      "status": "active",
+      "currentSKU": "SKU-002"
+    },
+    {
+      "id": "line-007",
+      "plantId": "plant-003",
+      "name": "Line C2",
+      "plantCode": "BLR",
+      "status": "active",
+      "currentSKU": "SKU-008"
+    }
+  ],
+  "skus": [
+    {
+      "id": "SKU-001",
+      "name": "Premium Mix 25kg",
+      "code": "SKU-001",
+      "category": "Cement Mix",
+      "unitOfMeasure": "cases",
+      "shelfLifeDays": 90
+    },
+    {
+      "id": "SKU-002",
+      "name": "Standard Mix 50kg",
+      "code": "SKU-002",
+      "category": "Cement Mix",
+      "unitOfMeasure": "cases",
+      "shelfLifeDays": 120
+    },
+    {
+      "id": "SKU-003",
+      "name": "Quick Set 25kg",
+      "code": "SKU-003",
+      "category": "Cement Mix",
+      "unitOfMeasure": "cases",
+      "shelfLifeDays": 60
+    },
+    {
+      "id": "SKU-004",
+      "name": "Adhesive Mortar 20kg",
+      "code": "SKU-004",
+      "category": "Mortar",
+      "unitOfMeasure": "cases",
+      "shelfLifeDays": 180
+    },
+    {
+      "id": "SKU-005",
+      "name": "Waterproof Mix 30kg",
+      "code": "SKU-005",
+      "category": "Specialty",
+      "unitOfMeasure": "cases",
+      "shelfLifeDays": 90
+    },
+    {
+      "id": "SKU-006",
+      "name": "Floor Leveling 25kg",
+      "code": "SKU-006",
+      "category": "Specialty",
+      "unitOfMeasure": "cases",
+      "shelfLifeDays": 150
+    },
+    {
+      "id": "SKU-007",
+      "name": "Tile Adhesive 20kg",
+      "code": "SKU-007",
+      "category": "Adhesive",
+      "unitOfMeasure": "cases",
+      "shelfLifeDays": 180
+    },
+    {
+      "id": "SKU-008",
+      "name": "Grout Mix 10kg",
+      "code": "SKU-008",
+      "category": "Finishing",
+      "unitOfMeasure": "cases",
+      "shelfLifeDays": 240
+    }
+  ],
+  "cfas": [
+    {
+      "id": "cfa-001",
+      "name": "Delhi CFA",
+      "location": "Delhi NCR",
+      "capacity": 25000,
+      "channelType": "Mixed",
+      "status": "active"
+    },
+    {
+      "id": "cfa-002",
+      "name": "Mumbai CFA",
+      "location": "Mumbai, Maharashtra",
+      "capacity": 30000,
+      "channelType": "GT",
+      "status": "active"
+    },
+    {
+      "id": "cfa-003",
+      "name": "Bangalore CFA",
+      "location": "Bangalore, Karnataka",
+      "capacity": 28000,
+      "channelType": "MT",
+      "status": "active"
+    },
+    {
+      "id": "direct-001",
+      "name": "Direct - Large Projects",
+      "location": "Various",
+      "capacity": 50000,
+      "channelType": "Institutions",
+      "status": "active"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "supp-001",
+      "name": "Cement Suppliers Ltd",
+      "materialType": "raw-material",
+      "paymentTerms": "Net 30",
+      "companyEntity": "Plant",
+      "status": "active"
+    },
+    {
+      "id": "supp-002",
+      "name": "Packaging Solutions Inc",
+      "materialType": "packaging-material",
+      "paymentTerms": "Net 45",
+      "companyEntity": "Plant",
+      "status": "active"
+    },
+    {
+      "id": "supp-003",
+      "name": "Chemical Additives Co",
+      "materialType": "raw-material",
+      "paymentTerms": "Net 30",
+      "companyEntity": "HO",
+      "status": "active"
+    }
+  ]
+}

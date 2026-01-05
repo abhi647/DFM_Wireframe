@@ -1,0 +1,1058 @@
+{
+  "production": {
+    "plantWiseProduction": {
+      "title": "Production (Plant-wise)",
+      "unit": "cases",
+      "period": "FTD",
+      "mtdAvg": 42350,
+      "ftd": 41200,
+      "target": 45000,
+      "status": "warning",
+      "trend": [
+        38500,
+        39200,
+        41000,
+        40500,
+        42100,
+        41800,
+        41200,
+        38500,
+        39200,
+        41000,
+        40500,
+        42100,
+        41800,
+        41200,
+        38500,
+        39200,
+        41000,
+        40500,
+        42100,
+        41800,
+        41200,
+        38500,
+        39200,
+        41000,
+        40500,
+        42100,
+        41800,
+        41200,
+        38500,
+        39200
+      ],
+      "breakdown": [
+        {
+          "plantId": "plant-001",
+          "plantName": "Greater Noida",
+          "plantCode": "GN",
+          "value": 18500,
+          "target": 20000,
+          "status": "warning",
+          "lines": [
+            {
+              "lineId": "line-001",
+              "lineName": "Line A1",
+              "value": 8200,
+              "operationalHours": 22,
+              "changeoverHours": 1.5,
+              "shutdownHours": 0.5,
+              "sku": "SKU-001"
+            },
+            {
+              "lineId": "line-002",
+              "lineName": "Line A2",
+              "value": 7800,
+              "operationalHours": 21,
+              "changeoverHours": 2,
+              "shutdownHours": 1,
+              "sku": "SKU-003"
+            },
+            {
+              "lineId": "line-003",
+              "lineName": "Line A3",
+              "value": 2500,
+              "operationalHours": 8,
+              "changeoverHours": 0,
+              "shutdownHours": 16,
+              "sku": null,
+              "alert": "Maintenance - Low production"
+            }
+          ]
+        },
+        {
+          "plantId": "plant-002",
+          "plantName": "Pune",
+          "plantCode": "PUN",
+          "value": 13200,
+          "target": 15000,
+          "status": "warning",
+          "lines": [
+            {
+              "lineId": "line-004",
+              "lineName": "Line B1",
+              "value": 7100,
+              "operationalHours": 23,
+              "changeoverHours": 0.5,
+              "shutdownHours": 0.5,
+              "sku": "SKU-005"
+            },
+            {
+              "lineId": "line-005",
+              "lineName": "Line B2",
+              "value": 6100,
+              "operationalHours": 20,
+              "changeoverHours": 3,
+              "shutdownHours": 1,
+              "sku": "SKU-007"
+            }
+          ]
+        },
+        {
+          "plantId": "plant-003",
+          "plantName": "Bangalore",
+          "plantCode": "BLR",
+          "value": 9500,
+          "target": 10000,
+          "status": "good",
+          "lines": [
+            {
+              "lineId": "line-006",
+              "lineName": "Line C1",
+              "value": 5200,
+              "operationalHours": 23.5,
+              "changeoverHours": 0.5,
+              "shutdownHours": 0,
+              "sku": "SKU-002"
+            },
+            {
+              "lineId": "line-007",
+              "lineName": "Line C2",
+              "value": 4300,
+              "operationalHours": 22,
+              "changeoverHours": 1.5,
+              "shutdownHours": 0.5,
+              "sku": "SKU-008"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "dispatch": {
+    "plantWiseDispatch": {
+      "title": "Dispatch (Plant-wise)",
+      "unit": "cases",
+      "period": "FTD",
+      "mtdAvg": 40100,
+      "ftd": 39800,
+      "target": 43000,
+      "status": "warning",
+      "trend": [
+        37200,
+        38500,
+        40200,
+        39500,
+        41000,
+        40200,
+        39800,
+        37200,
+        38500,
+        40200,
+        39500,
+        41000,
+        40200,
+        39800,
+        37200,
+        38500,
+        40200,
+        39500,
+        41000,
+        40200,
+        39800,
+        37200,
+        38500,
+        40200,
+        39500,
+        41000,
+        40200,
+        39800,
+        37200,
+        38500
+      ],
+      "breakdown": [
+        {
+          "plantId": "plant-001",
+          "plantName": "Greater Noida",
+          "plantCode": "GN",
+          "value": 17200,
+          "destinations": [
+            {
+              "type": "CFA",
+              "name": "Delhi CFA",
+              "value": 12000
+            },
+            {
+              "type": "Direct",
+              "name": "Direct - Large Projects",
+              "value": 5200
+            }
+          ]
+        },
+        {
+          "plantId": "plant-002",
+          "plantName": "Pune",
+          "plantCode": "PUN",
+          "value": 13500,
+          "destinations": [
+            {
+              "type": "CFA",
+              "name": "Mumbai CFA",
+              "value": 10200
+            },
+            {
+              "type": "Direct",
+              "name": "Direct - Large Projects",
+              "value": 3300
+            }
+          ]
+        },
+        {
+          "plantId": "plant-003",
+          "plantName": "Bangalore",
+          "plantCode": "BLR",
+          "value": 9100,
+          "destinations": [
+            {
+              "type": "CFA",
+              "name": "Bangalore CFA",
+              "value": 7800
+            },
+            {
+              "type": "Direct",
+              "name": "Direct - Large Projects",
+              "value": 1300
+            }
+          ]
+        }
+      ]
+    },
+    "otifPercentage": {
+      "title": "OTIF%",
+      "unit": "%",
+      "period": "MTD",
+      "value": 87.3,
+      "target": 95,
+      "status": "critical",
+      "trend": [
+        85.2,
+        86.1,
+        87.8,
+        88.2,
+        86.9,
+        87.5,
+        87.3,
+        85.2,
+        86.1,
+        87.8,
+        88.2,
+        86.9,
+        87.5,
+        87.3,
+        85.2,
+        86.1,
+        87.8,
+        88.2,
+        86.9,
+        87.5,
+        87.3,
+        85.2,
+        86.1,
+        87.8,
+        88.2,
+        86.9,
+        87.5,
+        87.3,
+        85.2,
+        86.1
+      ],
+      "breakdown": [
+        {
+          "segment": "CFA",
+          "value": 89.2,
+          "locations": [
+            {
+              "name": "Delhi CFA",
+              "value": 91.5,
+              "rootCauses": {
+                "stockNotAvailable": 4.2,
+                "warehouseDelays": 2.8,
+                "transitDelays": 1.5
+              }
+            },
+            {
+              "name": "Mumbai CFA",
+              "value": 88.7,
+              "rootCauses": {
+                "stockNotAvailable": 5.8,
+                "warehouseDelays": 3.2,
+                "transitDelays": 2.3
+              }
+            },
+            {
+              "name": "Bangalore CFA",
+              "value": 87.5,
+              "rootCauses": {
+                "stockNotAvailable": 6.5,
+                "warehouseDelays": 4.1,
+                "transitDelays": 1.9
+              }
+            }
+          ]
+        },
+        {
+          "segment": "Direct",
+          "value": 82.1,
+          "locations": [
+            {
+              "name": "Direct - Large Projects",
+              "value": 82.1,
+              "rootCauses": {
+                "stockNotAvailable": 8.2,
+                "warehouseDelays": 5.7,
+                "transitDelays": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "cartonFillRate": {
+      "title": "Carton Fill Rate",
+      "unit": "%",
+      "period": "MTD",
+      "value": 92.4,
+      "target": 98,
+      "status": "warning",
+      "breakdown": [
+        {
+          "segment": "CFA",
+          "value": 94.2,
+          "locations": [
+            {
+              "name": "Delhi CFA",
+              "value": 95.8
+            },
+            {
+              "name": "Mumbai CFA",
+              "value": 93.5
+            },
+            {
+              "name": "Bangalore CFA",
+              "value": 93.3
+            }
+          ]
+        },
+        {
+          "segment": "Direct",
+          "value": 88.1,
+          "locations": [
+            {
+              "name": "Direct - Large Projects",
+              "value": 88.1
+            }
+          ]
+        }
+      ],
+      "rootCauses": {
+        "stockNotAvailable": 5.2,
+        "stockAvailableNotInvoiced": 2.4
+      }
+    },
+    "skuFillRate": {
+      "title": "SKU Fill Rate",
+      "unit": "%",
+      "period": "MTD",
+      "value": 89.7,
+      "target": 95,
+      "status": "warning",
+      "breakdown": [
+        {
+          "segment": "CFA",
+          "value": 91.5,
+          "locationSkuBreakdown": [
+            {
+              "location": "Delhi CFA",
+              "sku": "SKU-001",
+              "value": 96.2
+            },
+            {
+              "location": "Delhi CFA",
+              "sku": "SKU-003",
+              "value": 88.5
+            },
+            {
+              "location": "Mumbai CFA",
+              "sku": "SKU-005",
+              "value": 92.1
+            },
+            {
+              "location": "Bangalore CFA",
+              "sku": "SKU-002",
+              "value": 90.3
+            }
+          ]
+        },
+        {
+          "segment": "Direct",
+          "value": 85.2,
+          "locationSkuBreakdown": [
+            {
+              "location": "Direct - Large Projects",
+              "sku": "SKU-001",
+              "value": 82.5
+            },
+            {
+              "location": "Direct - Large Projects",
+              "sku": "SKU-004",
+              "value": 87.9
+            }
+          ]
+        }
+      ],
+      "rootCauses": {
+        "stockNotAvailable": 7.1,
+        "stockAvailableNotInvoiced": 3.2
+      }
+    }
+  },
+  "inventory": {
+    "rmpmUnloading": {
+      "title": "RM/PM Trucks - Unloading Delays",
+      "unit": "trucks",
+      "period": "FTD",
+      "value": 8,
+      "threshold24h": 5,
+      "threshold48h": 2,
+      "status": "critical",
+      "trend": [
+        6,
+        7,
+        5,
+        9,
+        7,
+        8,
+        8,
+        6,
+        7,
+        5,
+        9,
+        7,
+        8,
+        8,
+        6,
+        7,
+        5,
+        9,
+        7,
+        8,
+        8,
+        6,
+        7,
+        5,
+        9,
+        7,
+        8,
+        8,
+        6,
+        7
+      ],
+      "breakdown": [
+        {
+          "supplierId": "supp-001",
+          "supplierName": "Cement Suppliers Ltd",
+          "trucksDelayed": 5,
+          "rootCauses": {
+            "gateEntryDelay": 2,
+            "qualityInspectionDelay": 2,
+            "unloadingDelay": 1
+          }
+        },
+        {
+          "supplierId": "supp-002",
+          "supplierName": "Packaging Solutions Inc",
+          "trucksDelayed": 2,
+          "rootCauses": {
+            "gateEntryDelay": 0,
+            "qualityInspectionDelay": 1,
+            "unloadingDelay": 1
+          }
+        },
+        {
+          "supplierId": "supp-003",
+          "supplierName": "Chemical Additives Co",
+          "trucksDelayed": 1,
+          "rootCauses": {
+            "gateEntryDelay": 1,
+            "qualityInspectionDelay": 0,
+            "unloadingDelay": 0
+          }
+        }
+      ]
+    },
+    "rmpmStockIssues": {
+      "title": "RM/PM Stock Issues",
+      "unit": "SKUs",
+      "period": "As on date",
+      "stockout": 3,
+      "lowStock": 5,
+      "highStock": 2,
+      "status": "critical",
+      "trend": [
+        2,
+        3,
+        4,
+        3,
+        4,
+        3,
+        3,
+        2,
+        3,
+        4,
+        3,
+        4,
+        3,
+        3,
+        2,
+        3,
+        4,
+        3,
+        4,
+        3,
+        3,
+        2,
+        3,
+        4,
+        3,
+        4,
+        3,
+        3,
+        2,
+        3
+      ],
+      "breakdown": [
+        {
+          "sku": "Cement - Grade 53",
+          "status": "stockout",
+          "daysOfStock": 0,
+          "actualConsumption": 1200,
+          "forecast": 1000,
+          "actualPurchase": 800,
+          "forecastPurchase": 1000,
+          "orderTAT": 8,
+          "normTAT": 5,
+          "pendingMRNs": 2
+        },
+        {
+          "sku": "Polymer Additive",
+          "status": "lowStock",
+          "daysOfStock": 2,
+          "actualConsumption": 450,
+          "forecast": 400,
+          "actualPurchase": 380,
+          "forecastPurchase": 400,
+          "orderTAT": 6,
+          "normTAT": 4,
+          "pendingMRNs": 1
+        },
+        {
+          "sku": "25kg PP Bags",
+          "status": "highStock",
+          "daysOfStock": 35,
+          "actualConsumption": 8500,
+          "forecast": 12000,
+          "actualPurchase": 15000,
+          "forecastPurchase": 12000,
+          "orderTAT": 3,
+          "normTAT": 3,
+          "pendingMRNs": 0
+        }
+      ]
+    },
+    "rmpmExpiry": {
+      "title": "RM/PM Expiry",
+      "unit": "kgs",
+      "period": "As on date",
+      "value": 2850,
+      "status": "warning",
+      "trend": [
+        2100,
+        2300,
+        2500,
+        2650,
+        2750,
+        2800,
+        2850,
+        2100,
+        2300,
+        2500,
+        2650,
+        2750,
+        2800,
+        2850,
+        2100,
+        2300,
+        2500,
+        2650,
+        2750,
+        2800,
+        2850,
+        2100,
+        2300,
+        2500,
+        2650,
+        2750,
+        2800,
+        2850,
+        2100,
+        2300
+      ],
+      "breakdown": [
+        {
+          "sku": "Polymer Additive - Batch A123",
+          "expiredQty": 1200,
+          "actualConsumption": 450,
+          "forecast": 600
+        },
+        {
+          "sku": "Waterproofing Agent - Batch B456",
+          "expiredQty": 950,
+          "actualConsumption": 320,
+          "forecast": 500
+        },
+        {
+          "sku": "Cement - Grade 43 - Batch C789",
+          "expiredQty": 700,
+          "actualConsumption": 800,
+          "forecast": 900
+        }
+      ]
+    },
+    "rmpmRejections": {
+      "title": "RM/PM Rejections",
+      "unit": "%",
+      "period": "MTD",
+      "value": 3.2,
+      "target": 2,
+      "status": "warning",
+      "skuBreakdown": [
+        {
+          "sku": "Cement - Grade 53",
+          "rejectionRate": 4.5,
+          "rejectedQty": 2250,
+          "receivedQty": 50000
+        },
+        {
+          "sku": "Polymer Additive",
+          "rejectionRate": 2.8,
+          "rejectedQty": 140,
+          "receivedQty": 5000
+        },
+        {
+          "sku": "25kg PP Bags",
+          "rejectionRate": 1.2,
+          "rejectedQty": 120,
+          "receivedQty": 10000
+        }
+      ],
+      "supplierBreakdown": [
+        {
+          "supplier": "Cement Suppliers Ltd",
+          "rejectionRate": 4.1,
+          "rejectedQty": 2050,
+          "receivedQty": 50000
+        },
+        {
+          "supplier": "Chemical Additives Co",
+          "rejectionRate": 2.5,
+          "rejectedQty": 125,
+          "receivedQty": 5000
+        },
+        {
+          "supplier": "Packaging Solutions Inc",
+          "rejectionRate": 1.5,
+          "rejectedQty": 135,
+          "receivedQty": 9000
+        }
+      ]
+    },
+    "stockAge": {
+      "title": "Stock Age at Plants",
+      "unit": "cases",
+      "period": "As on date",
+      "lessThan50Percent": 1850,
+      "lessThan20Percent": 420,
+      "expired": 85,
+      "status": "warning",
+      "breakdown": [
+        {
+          "sku": "Quick Set 25kg",
+          "lessThan50Percent": 650,
+          "lessThan20Percent": 180,
+          "expired": 45,
+          "valueINR": 325000
+        },
+        {
+          "sku": "Premium Mix 25kg",
+          "lessThan50Percent": 520,
+          "lessThan20Percent": 120,
+          "expired": 25,
+          "valueINR": 248000
+        },
+        {
+          "sku": "Waterproof Mix 30kg",
+          "lessThan50Percent": 680,
+          "lessThan20Percent": 120,
+          "expired": 15,
+          "valueINR": 412000
+        }
+      ]
+    }
+  },
+  "logistics": {
+    "truckL1L2Performance": {
+      "title": "Truck L1/L2 Performance",
+      "unit": "%",
+      "period": "FTD",
+      "l1Percentage": 78.5,
+      "l2Percentage": 15.2,
+      "target": 90,
+      "status": "critical",
+      "trend": [
+        76.2,
+        77.8,
+        79.1,
+        78.3,
+        77.5,
+        78.9,
+        78.5,
+        76.2,
+        77.8,
+        79.1,
+        78.3,
+        77.5,
+        78.9,
+        78.5,
+        76.2,
+        77.8,
+        79.1,
+        78.3,
+        77.5,
+        78.9,
+        78.5,
+        76.2,
+        77.8,
+        79.1,
+        78.3,
+        77.5,
+        78.9,
+        78.5,
+        76.2,
+        77.8
+      ],
+      "breakdown": [
+        {
+          "segment": "CFA",
+          "l1Percentage": 82.1,
+          "l2Percentage": 12.5,
+          "locations": [
+            {
+              "name": "Delhi CFA",
+              "l1Percentage": 85.2,
+              "l2Percentage": 10.3,
+              "defaulters": [
+                "Route A - Heavy traffic",
+                "Route B - Road work"
+              ]
+            },
+            {
+              "name": "Mumbai CFA",
+              "l1Percentage": 80.5,
+              "l2Percentage": 13.8,
+              "defaulters": [
+                "Route C - Port delays"
+              ],
+              "cfaUnloadingDelays": 2.5
+            },
+            {
+              "name": "Bangalore CFA",
+              "l1Percentage": 80.7,
+              "l2Percentage": 13.2,
+              "defaulters": [
+                "Route D - Traffic"
+              ],
+              "cfaUnloadingDelays": 1.8
+            }
+          ]
+        },
+        {
+          "segment": "Direct",
+          "l1Percentage": 71.2,
+          "l2Percentage": 20.5,
+          "locations": [
+            {
+              "name": "Direct - Large Projects",
+              "l1Percentage": 71.2,
+              "l2Percentage": 20.5,
+              "defaulters": [
+                "Site access delays",
+                "Documentation issues"
+              ],
+              "cfaUnloadingDelays": 4.2
+            }
+          ]
+        }
+      ]
+    },
+    "loadability": {
+      "title": "Loadability to CFA/Direct",
+      "unit": "%",
+      "period": "FTD",
+      "value": 84.7,
+      "target": 90,
+      "status": "warning",
+      "trend": [
+        83.2,
+        84.5,
+        85.8,
+        84.2,
+        83.9,
+        85.1,
+        84.7,
+        83.2,
+        84.5,
+        85.8,
+        84.2,
+        83.9,
+        85.1,
+        84.7,
+        83.2,
+        84.5,
+        85.8,
+        84.2,
+        83.9,
+        85.1,
+        84.7,
+        83.2,
+        84.5,
+        85.8,
+        84.2,
+        83.9,
+        85.1,
+        84.7,
+        83.2,
+        84.5
+      ],
+      "breakdown": [
+        {
+          "segment": "CFA",
+          "value": 86.5,
+          "locations": [
+            {
+              "name": "Delhi CFA",
+              "value": 88.2,
+              "exceptionReason": "Optimal packing"
+            },
+            {
+              "name": "Mumbai CFA",
+              "value": 85.7,
+              "exceptionReason": "Mixed SKU loads"
+            },
+            {
+              "name": "Bangalore CFA",
+              "value": 85.6,
+              "exceptionReason": "Small order consolidation"
+            }
+          ]
+        },
+        {
+          "segment": "Direct",
+          "value": 81.3,
+          "locations": [
+            {
+              "name": "Direct - Large Projects",
+              "value": 81.3,
+              "exceptionReason": "Special packaging requirements"
+            }
+          ]
+        }
+      ]
+    },
+    "truckTurnaroundTime": {
+      "title": "Average Truck Turnaround Time (Greater Noida)",
+      "unit": "hours",
+      "period": "FTD",
+      "value": 4.8,
+      "target": 3.5,
+      "status": "warning",
+      "trend": [
+        5.2,
+        4.9,
+        4.5,
+        4.7,
+        5.1,
+        4.6,
+        4.8,
+        5.2,
+        4.9,
+        4.5,
+        4.7,
+        5.1,
+        4.6,
+        4.8,
+        5.2,
+        4.9,
+        4.5,
+        4.7,
+        5.1,
+        4.6,
+        4.8,
+        5.2,
+        4.9,
+        4.5,
+        4.7,
+        5.1,
+        4.6,
+        4.8,
+        5.2,
+        4.9
+      ],
+      "breakdown": [
+        {
+          "segment": "CFA",
+          "value": 4.5,
+          "locations": [
+            {
+              "name": "Delhi CFA",
+              "value": 4.2,
+              "routeAdherence": 92
+            },
+            {
+              "name": "Mumbai CFA",
+              "value": 4.8,
+              "routeAdherence": 85
+            }
+          ]
+        },
+        {
+          "segment": "Direct",
+          "value": 5.5,
+          "locations": [
+            {
+              "name": "Direct - Large Projects",
+              "value": 5.5,
+              "routeAdherence": 78
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "quality": {
+    "airLeakAverage": {
+      "title": "Air Leak Test - Quality",
+      "unit": "%",
+      "period": "FTD",
+      "value": 2.8,
+      "target": 2,
+      "status": "warning",
+      "trend": [
+        2.5,
+        2.7,
+        2.9,
+        2.6,
+        3.1,
+        2.7,
+        2.8,
+        2.5,
+        2.7,
+        2.9,
+        2.6,
+        3.1,
+        2.7,
+        2.8,
+        2.5,
+        2.7,
+        2.9,
+        2.6,
+        3.1,
+        2.7,
+        2.8,
+        2.5,
+        2.7,
+        2.9,
+        2.6,
+        3.1,
+        2.7,
+        2.8,
+        2.5,
+        2.7
+      ],
+      "breakdown": [
+        {
+          "plantId": "plant-001",
+          "plantName": "Greater Noida",
+          "plantCode": "GN",
+          "failureRate": 3.2,
+          "failedSamples": 16,
+          "totalSamples": 500,
+          "skuBreakdown": [
+            {
+              "sku": "SKU-001",
+              "failureRate": 2.8
+            },
+            {
+              "sku": "SKU-003",
+              "failureRate": 3.5
+            }
+          ]
+        },
+        {
+          "plantId": "plant-002",
+          "plantName": "Pune",
+          "plantCode": "PUN",
+          "failureRate": 2.5,
+          "failedSamples": 10,
+          "totalSamples": 400,
+          "skuBreakdown": [
+            {
+              "sku": "SKU-005",
+              "failureRate": 2.2
+            },
+            {
+              "sku": "SKU-007",
+              "failureRate": 2.7
+            }
+          ]
+        },
+        {
+          "plantId": "plant-003",
+          "plantName": "Bangalore",
+          "plantCode": "BLR",
+          "failureRate": 2.1,
+          "failedSamples": 7,
+          "totalSamples": 350,
+          "skuBreakdown": [
+            {
+              "sku": "SKU-002",
+              "failureRate": 1.8
+            },
+            {
+              "sku": "SKU-008",
+              "failureRate": 2.4
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

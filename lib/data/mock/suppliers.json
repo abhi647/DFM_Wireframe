@@ -1,0 +1,26 @@
+[
+  {
+    "id": "supplier-1",
+    "name": "ABC Raw Materials",
+    "materialType": "raw-material",
+    "paymentTerms": "Net 30",
+    "companyEntity": "HO",
+    "status": "active"
+  },
+  {
+    "id": "supplier-2",
+    "name": "XYZ Packaging",
+    "materialType": "packaging-material",
+    "paymentTerms": "Net 45",
+    "companyEntity": "Plant",
+    "status": "active"
+  },
+  {
+    "id": "supplier-3",
+    "name": "PQR Supplies",
+    "materialType": "both",
+    "paymentTerms": "Net 30",
+    "companyEntity": "HO",
+    "status": "active"
+  }
+]

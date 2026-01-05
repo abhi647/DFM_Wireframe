@@ -1,0 +1,181 @@
+{
+  "cfas": [
+    {
+      "id": "cfa-001",
+      "name": "Delhi CFA",
+      "location": "Delhi NCR",
+      "capacity": 25000,
+      "channelType": "Mixed",
+      "status": "active"
+    },
+    {
+      "id": "cfa-002",
+      "name": "Mumbai CFA",
+      "location": "Mumbai, Maharashtra",
+      "capacity": 20000,
+      "channelType": "Mixed",
+      "status": "active"
+    },
+    {
+      "id": "cfa-003",
+      "name": "Bangalore CFA",
+      "location": "Bangalore, Karnataka",
+      "capacity": 18000,
+      "channelType": "Mixed",
+      "status": "active"
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-001",
+      "name": "BuildMart Retail",
+      "code": "BM-001",
+      "type": "Retail Chain",
+      "channel": "Modern Trade"
+    },
+    {
+      "id": "cust-002",
+      "name": "ConstructCo Enterprises",
+      "code": "CC-002",
+      "type": "B2B Distributor",
+      "channel": "General Trade"
+    },
+    {
+      "id": "cust-003",
+      "name": "HomePro Solutions",
+      "code": "HP-003",
+      "type": "E-commerce Partner",
+      "channel": "E-commerce"
+    },
+    {
+      "id": "cust-004",
+      "name": "MegaProject Builders",
+      "code": "MP-004",
+      "type": "Large Project",
+      "channel": "Large Projects"
+    },
+    {
+      "id": "cust-005",
+      "name": "Urban Hardware Stores",
+      "code": "UH-005",
+      "type": "Retail Chain",
+      "channel": "Modern Trade"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-001",
+      "orderNumber": "ORD-2024-001",
+      "customerId": "cust-001",
+      "customerName": "BuildMart Retail",
+      "cfaId": "cfa-001",
+      "cfaName": "Delhi CFA",
+      "orderDate": "2024-01-15",
+      "targetDeliveryDate": "2024-01-18",
+      "actualDeliveryDate": "2024-01-19",
+      "status": "delivered",
+      "totalQuantity": 500,
+      "invoicedQuantity": 480,
+      "deliveredQuantity": 480,
+      "channel": "Modern Trade"
+    },
+    {
+      "id": "ord-002",
+      "orderNumber": "ORD-2024-002",
+      "customerId": "cust-003",
+      "customerName": "HomePro Solutions",
+      "cfaId": "cfa-002",
+      "cfaName": "Mumbai CFA",
+      "orderDate": "2024-01-16",
+      "targetDeliveryDate": "2024-01-20",
+      "actualDeliveryDate": "2024-01-20",
+      "status": "delivered",
+      "totalQuantity": 300,
+      "invoicedQuantity": 300,
+      "deliveredQuantity": 300,
+      "channel": "E-commerce"
+    },
+    {
+      "id": "ord-003",
+      "orderNumber": "ORD-2024-003",
+      "customerId": "cust-004",
+      "customerName": "MegaProject Builders",
+      "cfaId": "cfa-001",
+      "cfaName": "Delhi CFA",
+      "orderDate": "2024-01-17",
+      "targetDeliveryDate": "2024-01-22",
+      "actualDeliveryDate": null,
+      "status": "pending",
+      "totalQuantity": 1200,
+      "invoicedQuantity": 950,
+      "deliveredQuantity": 0,
+      "channel": "Large Projects"
+    }
+  ],
+  "skus": [
+    {
+      "id": "SKU-001",
+      "name": "Premium Mix 25kg",
+      "code": "SKU-001",
+      "category": "Cement Mix",
+      "shelfLifeDays": 90,
+      "unitOfMeasure": "cases"
+    },
+    {
+      "id": "SKU-002",
+      "name": "Standard Mix 50kg",
+      "code": "SKU-002",
+      "category": "Cement Mix",
+      "shelfLifeDays": 120,
+      "unitOfMeasure": "cases"
+    },
+    {
+      "id": "SKU-003",
+      "name": "Quick Set 25kg",
+      "code": "SKU-003",
+      "category": "Cement Mix",
+      "shelfLifeDays": 60,
+      "unitOfMeasure": "cases"
+    },
+    {
+      "id": "SKU-004",
+      "name": "Adhesive Mortar 20kg",
+      "code": "SKU-004",
+      "category": "Mortar",
+      "shelfLifeDays": 180,
+      "unitOfMeasure": "cases"
+    },
+    {
+      "id": "SKU-005",
+      "name": "Waterproof Mix 30kg",
+      "code": "SKU-005",
+      "category": "Specialty",
+      "shelfLifeDays": 90,
+      "unitOfMeasure": "cases"
+    },
+    {
+      "id": "SKU-006",
+      "name": "Floor Leveling 25kg",
+      "code": "SKU-006",
+      "category": "Specialty",
+      "shelfLifeDays": 150,
+      "unitOfMeasure": "cases"
+    },
+    {
+      "id": "SKU-007",
+      "name": "Tile Adhesive 20kg",
+      "code": "SKU-007",
+      "category": "Adhesive",
+      "shelfLifeDays": 180,
+      "unitOfMeasure": "cases"
+    },
+    {
+      "id": "SKU-008",
+      "name": "Grout Mix 10kg",
+      "code": "SKU-008",
+      "category": "Finishing",
+      "shelfLifeDays": 240,
+      "unitOfMeasure": "cases"
+    }
+  ]
+}

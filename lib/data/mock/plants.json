@@ -1,0 +1,23 @@
+[
+  {
+    "id": "plant-1",
+    "name": "Chennai Manufacturing",
+    "location": "Chennai, Tamil Nadu",
+    "capacity": 10000,
+    "status": "active"
+  },
+  {
+    "id": "plant-2",
+    "name": "Bangalore Production",
+    "location": "Bangalore, Karnataka",
+    "capacity": 8000,
+    "status": "active"
+  },
+  {
+    "id": "plant-3",
+    "name": "Mumbai Plant",
+    "location": "Mumbai, Maharashtra",
+    "capacity": 12000,
+    "status": "active"
+  }
+]

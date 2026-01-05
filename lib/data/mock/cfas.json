@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cfa-1",
+    "name": "Mumbai CFA",
+    "location": "Mumbai, Maharashtra",
+    "capacity": 5000,
+    "channelType": "MT",
+    "status": "active"
+  },
+  {
+    "id": "cfa-2",
+    "name": "Delhi CFA",
+    "location": "Delhi",
+    "capacity": 6000,
+    "channelType": "GT",
+    "status": "active"
+  },
+  {
+    "id": "cfa-3",
+    "name": "Kolkata CFA",
+    "location": "Kolkata, West Bengal",
+    "capacity": 4500,
+    "channelType": "Mixed",
+    "status": "active"
+  }
+]
